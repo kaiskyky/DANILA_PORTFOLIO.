@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KaiCreates | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Navigation -->
+<header class="header">
+  <nav class="nav">
+    <div class="brand">KaiCreates.com</div>
+    <ul class="nav-links">
+      <li><a href="#" onclick="showPage('home')" class="active">Home</a></li>
+      <li><a href="#" onclick="showPage('work')">Projects</a></li>
+      <li><a href="#" onclick="showPage('about')">About Me</a></li>
+      <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="page hero">
+  <div class="hero-content">
+    <img src="kai.jpg" alt="Profile Photo" class="profile-img" />
+    <div class="hero-text">
+      <h1>MY PORTFOLIO</h1>
+      <p class="by">BY:</p>
+      <h3>KYLE L. DANILA</h3>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="page section hidden">
+  <h2>My Work</h2>
+ <div class="projects-grid">
+    <div class="project-card">
+      <video controls>
+        <source src="Automated_Biometric_Attendance_Monitoring_System for Barangay Employees of DCS.mp4" type="video/mp4">
+      </video>
+      <h3>Video Pitch</h3>
+      <p>A video presentation showcasing the features and benefits of an Automated Biometric Attendance System for efficient employee monitoring, highlighting its real-time tracking and reporting capabilities.</p>
+    </div>
+
+    <div class="project-card">
+      <a href="monkeytalk.png" target="_blank">
+      <img src="monkeytalk.png" alt="Project 1">
+       </a>
+      <h3>Monkey Talk</h3>
+      <p>An animated short project created using Adobe Animate, showcasing character movements and simple storytelling techniques.</p>
+    </div>
+
+    <div class="project-card">
+      <a href="DANILA_PROJECT.png" target="_blank">
+      <img src="DANILA_PROJECT.png" alt="Project 2">
+      </a>
+      <h3>Social Media Poster</h3>
+      <p>A creative poster design project focusing on visual hierarchy, typography, and color composition to convey a clear message.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="page section hidden">
+  <h2>About Me</h2>
+  <div class="about-content">
+      <div class="profile">
+        <img src="kai.jpg" alt="Kyle Danila" class="profile-img">
+      </div>
+      <div class="bio">
+        <p>Hi! I'm <strong>Kyle Danila</strong>, a student at <strong>Bohol Island State University</strong>, passionate about graphic design, animation, and web development. I enjoy creating interactive and visually appealing projects that communicate ideas effectively.</p>
+        
+        <h3>Skills & Tools</h3>
+        <ul>
+          <li>Adobe Animate, Photoshop, Illustrator</li>
+          <li>HTML, CSS, UI/UX Design</li>
+          <li>Creativity, Attention to Detail, Problem-solving</li>
+        </ul>
+
+        <h3>Interests & Goals</h3>
+        <p>I aim to create innovative digital designs and solutions that make processes easier and more enjoyable for users. I’m always eager to learn new tools and improve my skills.</p>
+
+        <h3>Fun Fact</h3>
+        <p><strong>I also enjoy watching tutorials, exploring design trends, and animating short characters for fun projects.</strong></p>
+      </div>
+    </div>
+</section>
+
+<section id="contact" class="page section hidden">
+  <h2>Contact</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" />
+    <input type="email" id="email" placeholder="Your Email" />
+    <textarea id="message" placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+    <p id="formMsg"></p>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>© 2025 KaiCreates</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
